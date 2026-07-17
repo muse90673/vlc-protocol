@@ -31,7 +31,7 @@
 这种方式不会出现命令行窗口，且性能最好。
 
 #### 直接下载安装
-1. 从 [Releases](https://github.com/northsea4/vlc-protocol/releases/latest) 页面下载最新的 [vlc-protocol-windows-exe.zip](https://github.com/northsea4/vlc-protocol/releases/latest/download/vlc-protocol-windows-exe.zip) 文件
+1. 从 [Releases](https://github.com/muse90673/vlc-protocol/releases/latest) 页面下载最新的 `vlc-protocol-windows-exe.zip` 文件
 2. 将下载的 zip 文件解压后把里面的文件复制到 VLC 安装目录
 3. 以管理员身份运行 `vlc-protocol-register.bat`
 
@@ -40,7 +40,7 @@
    - Windows: 使用 [MSYS2](https://www.msys2.org/) 安装
    - macOS: 使用 Homebrew 安装 `brew install mingw-w64`
    - Linux: 使用包管理器安装，如 `sudo apt install gcc-mingw-w64`
-2. 克隆仓库：`git clone https://github.com/northsea4/vlc-protocol.git`
+2. 克隆仓库：`git clone https://github.com/muse90673/vlc-protocol.git`
 3. 进入目录：`cd vlc-protocol/windows/exe/`
 4. 编译：`./build.sh`
 

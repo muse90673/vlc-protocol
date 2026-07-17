@@ -4,7 +4,7 @@
 
 ### 安装：
 ```shell
-curl -LO https://github.com/northsea4/vlc-protocol/releases/latest/download/vlc-protocol-linux.zip
+curl -LO https://github.com/muse90673/vlc-protocol/releases/latest/download/vlc-protocol-linux.zip
 unzip vlc-protocol-linux.zip -d ./vlc-protocol-linux/
 cd ./vlc-protocol-linux
 sudo cp vlc-protocol /usr/local/bin/

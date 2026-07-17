@@ -31,7 +31,7 @@ This method is easy to install, but a command prompt window will briefly appear 
 This method does not show a command prompt window and offers the best performance.
 
 #### Download and Install
-1. Download the latest [vlc-protocol-windows-exe.zip](https://github.com/northsea4/vlc-protocol/releases/latest/download/vlc-protocol-windows-exe.zip) from the [Releases](https://github.com/northsea4/vlc-protocol/releases/latest) page
+1. Download the latest `vlc-protocol-windows-exe.zip` from the [Releases](https://github.com/muse90673/vlc-protocol/releases/latest) page
 2. Extract the downloaded zip file and copy its contents to the VLC installation directory
 3. Run `vlc-protocol-register.bat` as administrator
 
@@ -40,7 +40,7 @@ This method does not show a command prompt window and offers the best performanc
    - Windows: Use [MSYS2](https://www.msys2.org/) to install
    - macOS: Install via Homebrew `brew install mingw-w64`
    - Linux: Install via package manager, e.g., `sudo apt install gcc-mingw-w64`
-2. Clone the repository: `git clone https://github.com/northsea4/vlc-protocol.git`
+2. Clone the repository: `git clone https://github.com/muse90673/vlc-protocol.git`
 3. Navigate to the directory: `cd vlc-protocol/windows/exe/`
 4. Build: `./build.sh`
 
